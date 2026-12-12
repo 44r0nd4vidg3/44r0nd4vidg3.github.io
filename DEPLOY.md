@@ -12,7 +12,8 @@ Production-ready static site. No build step required at deploy time (CSS is pre-
 - `404.html` — themed not-found page
 
 **Assets**
-- `tailwind.css` — compiled, minified styles (all pages depend on this)
+- `site.css` — shared SpaceX AI / Grok visual system (all pages depend on this)
+- `tailwind.css` — legacy compiled styles (kept for cache/compat; pages use `site.css`)
 - `hero.webp` + `hero.jpg` — hero background (WebP with JPEG fallback)
 - `card_image.jpg` — social share card (og:image / twitter:image)
 - `aaron_resume.pdf` — served by the Download CV button
